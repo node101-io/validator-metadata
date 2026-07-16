@@ -1,0 +1,19 @@
+{
+  "pub_key": "BLS_VER_KEY~iLSnUutMEAFg_q5fzbEN3HShU2m9bVLQsp_1dDY4uSq-0PCF2n5PBKRMJNQ38xL2jd0kiDG0Q-IClI9lbwyzCRhCyufxPSzfE7Iw3Gp9-QstsXSTPtksJHiSU9s37dUn21d4j6f3-1jT99dBPdQtaAIfTnUGDstK2ncsgoB23apY",
+  "name": "node101",
+  "description": "We provide infrastructure services, host non-profit developer-focused events, and offer user-friendly products for you to make the most of distributed value.",
+  "company_name": "node101",
+  "company_website": "https://node101.io",
+  "icon": {
+    "14x14": {
+      "@1x": "https://keybase.io/indie_validators/picture",
+      "@2x": "https://keybase.io/indie_validators/picture",
+      "@3x": "https://keybase.io/indie_validators/picture"
+    },
+    "24x24": {
+      "@1x": "https://keybase.io/indie_validators/picture",
+      "@2x": "https://keybase.io/indie_validators/picture",
+      "@3x": "https://keybase.io/indie_validators/picture"
+    }
+  }
+}
